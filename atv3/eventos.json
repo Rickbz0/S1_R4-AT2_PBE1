@@ -1,0 +1,22 @@
+[
+    { 
+        "id": 1,
+        "nome": "Ir ao shopping",
+        "data": "2025-08-01" 
+    },
+    { 
+        "id": 2,
+        "nome": "Senai",
+        "data": "2025-08-02" 
+    },
+    { 
+        "id": 3,
+        "nome": "Reuniao semanal",
+        "data": "2025-08-03"
+    },
+    {
+        "id": 4,
+        "nome": "Jantar em familia",
+        "data": "2025-08-04"
+    }
+]

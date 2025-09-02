@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Henrique Felipe Bezerra Oliveira",
+        "email": "henrique@gmail.com"
+    },
+    {
+        "id": 2,
+        "nome": "Vinicius Paes",
+        "email": "vinicius@gmail.com"
+    },
+    {
+        "id": 3,
+        "nome": "Richard Cruz",
+        "email": "richard@gmail.com"
+    },
+    {
+        "id": 4,
+        "nome": "Joao vitor Dias De Jesus",
+        "email": "richard@gmail.com"
+    },
+    {
+        "id": 5,
+        "nome": "Nicolas Coutinho",
+        "email": "richard@gmail.com"
+    }
+]

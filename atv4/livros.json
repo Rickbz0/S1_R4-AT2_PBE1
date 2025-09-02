@@ -1,0 +1,26 @@
+[
+    { 
+        "id": 1,
+        "titulo": "O Pequeno Principe",
+        "autor": "Ricardo",
+        "ano": "1943" 
+    },
+    { 
+        "id": 2,
+        "titulo": "Os Miseraveis",
+        "autor": "Vitor",
+        "ano": "1862" 
+    },
+    { 
+        "id": 3,
+        "titulo": "Dom Casmurro",
+        "autor": "Machado",
+        "ano": "1899" 
+    },
+    { 
+        "id": 4,
+        "titulo": "A Cabana",
+        "autor": "William",
+        "ano": "2007" 
+    }
+]
